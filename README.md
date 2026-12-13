@@ -71,7 +71,7 @@ Added client-side validation to alert users immediately if non-positive or inval
 
 ![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/overweight.png "Overweight Result Example")
 
-![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/obese.png"Obese Result Example")
+![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/obese.png "Obese Result Example")
 
 #### Input Validation Error Example
     
