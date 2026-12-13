@@ -65,17 +65,17 @@ Added client-side validation to alert users immediately if non-positive or inval
 
 #### Normal Weight Result Example
 
-![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/normal.png "Normal Weight Result Example")
+![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/blob/main/screenshots/normal.png "Normal Weight Result Example")
 
 #### Overweight / Obese Result Example
 
-![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/overweight.png "Overweight Result Example")
+![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/blob/main/screenshots/overweight.png "Overweight Result Example")
 
-![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/obese.png "Obese Result Example")
+![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/blob/main/screenshots/obese.png "Obese Result Example")
 
 #### Input Validation Error Example
     
-![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/screenshots/error.png "Input Validation Error Example")
+![alt text](https://github.com/Kassymkhan7/bmi-calculator-nodejs/blob/main/screenshots/error.png "Input Validation Error Example")
 
 ## Summary & Final Reflection
 
